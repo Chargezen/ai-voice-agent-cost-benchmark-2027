@@ -1,0 +1,8 @@
+platform,model_type,base_monthly_usd,included_minutes,effective_per_min_low_usd,effective_per_min_high_usd,hipaa_addon_monthly_usd,bundled_phone_and_inbox,external_seat_cost_usd,checked_date,source_url
+Chargezen Concierge Starter,bundled_credit_pool,20,250,0.06,0.09,0,true,0,2026-12-29,https://chargezen.com/pricing
+Chargezen Concierge Pro,bundled_credit_pool,199,2500,0.06,0.09,0,true,0,2026-12-29,https://chargezen.com/concierge/ai-voice-agents
+Retell AI,metered_4_layer_api,0,0,0.125,0.31,500,false,80,2026-12-29,https://chargezen.com/compare/retell
+Vapi,metered_4_layer_api,0,0,0.13,0.33,2000,false,80,2026-12-29,https://chargezen.com/compare/vapi
+Bland AI Build,plan_plus_per_minute,299,0,0.14,0.18,500,false,80,2026-12-29,https://chargezen.com/compare/bland
+ElevenLabs Conversational AI,bundle_plus_burst,99,1100,0.10,0.18,500,false,80,2026-12-29,https://chargezen.com/concierge/ai-voice-agents
+PolyAI Enterprise,enterprise_annual_contract,12500,10000,0.00,0.00,0,false,0,2026-12-29,https://chargezen.com/compare/polyai
