@@ -46,6 +46,7 @@ Or run interactive scenarios in the browser (zero signup required):
 - **Interactive AI Voice Agent Cost Calculator:** https://chargezen.com/tools/ai-voice-agent-cost-calculator
 - **26 Copyable Industry Voice Agent Prompts:** https://chargezen.com/concierge/templates
 - **Head-to-Head Breakdowns:** [Retell AI vs Concierge](https://chargezen.com/compare/retell) · [Vapi vs Concierge](https://chargezen.com/compare/vapi) · [AI Voice Agents Overview](https://chargezen.com/concierge/ai-voice-agents)
+- **Published 2027 Architecture & TCO Teardowns:** [Substack Analysis](https://chargezenjerry.substack.com/p/retell-ai-vs-vapi-vs-all-in-voice) · [DEV Community Breakdown](https://dev.to/jerry_abrahamson/retell-ai-vs-vapi-vs-all-in-voice-clouds-what-10000-ai-call-minutes-actually-cost-in-2027-5fdi)
 
 ---
 
