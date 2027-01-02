@@ -45,8 +45,9 @@ python3 calculate_tco.py --minutes 10000 --seats 10 --hipaa
 Or run interactive scenarios in the browser (zero signup required):
 - **Interactive AI Voice Agent Cost Calculator:** https://chargezen.com/tools/ai-voice-agent-cost-calculator
 - **26 Copyable Industry Voice Agent Prompts:** https://chargezen.com/concierge/templates
-- **Head-to-Head Breakdowns:** [Retell AI vs Concierge](https://chargezen.com/compare/retell) · [Vapi vs Concierge](https://chargezen.com/compare/vapi) · [AI Voice Agents Overview](https://chargezen.com/concierge/ai-voice-agents)
-- **Published 2027 Architecture & TCO Teardowns:** [Substack Analysis](https://chargezenjerry.substack.com/p/retell-ai-vs-vapi-vs-all-in-voice) · [DEV Community Breakdown](https://dev.to/jerry_abrahamson/retell-ai-vs-vapi-vs-all-in-voice-clouds-what-10000-ai-call-minutes-actually-cost-in-2027-5fdi)
+- **Head-to-Head Breakdowns:** [Retell AI vs Concierge](https://chargezen.com/compare/retell) · [Vapi vs Concierge](https://chargezen.com/compare/vapi) · [Decagon AI vs Concierge](https://chargezen.com/compare/decagon) · [AI Voice Agents Overview](https://chargezen.com/concierge/ai-voice-agents)
+- **Chargezen Open Benchmarks Hub:** [https://chargezen.github.io/](https://chargezen.github.io/) · [Shopify Subscription & SaaS Pricing Benchmark (2027)](https://github.com/Chargezen/shopify-subscription-pricing-benchmark-2027)
+- **Published 2027 Architecture & TCO Teardowns:** [Substack Voice Analysis](https://chargezenjerry.substack.com/p/retell-ai-vs-vapi-vs-all-in-voice) · [Substack Decagon AI Audit](https://chargezenjerry.substack.com/p/decagon-ai-pricing-vs-published-credit) · [DEV Community Voice Breakdown](https://dev.to/jerry_abrahamson/retell-ai-vs-vapi-vs-all-in-voice-clouds-what-10000-ai-call-minutes-actually-cost-in-2027-5fdi) · [DEV Community Decagon AI Breakdown](https://dev.to/jerry_abrahamson/decagon-ai-pricing-vs-published-credit-support-platforms-the-hidden-two-stack-tax-2027-56b5)
 
 ---
 
